@@ -5,14 +5,14 @@
 Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont regrouper par binome dans 11 ecuries:
 
 {|
-!style="margin"margin:auto"
-! Noms 
+! style="text-align:left;"| Noms 
 ! Numéros 
 ! ecurie
 |-
 |Manon Lanza 
 | 10 
 | Alpine
+|-
 |Djilsi 
 | 15 
 | Alpine
@@ -20,6 +20,7 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 |Prime 
 | 4 
 | Black Adam
+|-
 |Bibi 
 | 11 
 | Black Adam
@@ -27,6 +28,7 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 |Xari 
 | 7 
 | Cupra Team Pax
+|-
 |Domingo 
 | 21 
 |Cupra Team Pax
@@ -34,6 +36,7 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 |Dobby 
 | 9 
 | Fruitz
+|-
 |Deujna 
 | 22 
 | Fruitz
@@ -41,20 +44,23 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 |seb 
 | 18 
 | IGraal
+|-
 |Sofyan 
 |19 
 | IGraal
 |-
 |Squeezie 
 | 6 
-| Mw2 Racing Team:
+| Mw2 Racing Team
+|-
 |Goaga 
 | 6 
-| Mw2 Racing Team:
+| Mw2 Racing Team
 |-
 |Sylvain Levy 
 | 2 
 |NordVPN Vilbrequin
+|-
 |Pierre Chabrier 
 | 5 
 |NordVPN Vilbrequin
@@ -62,6 +68,7 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 |Depielo 
 | 1 
 | Oscaro
+|-
 |Valouzz 
 | 14 
 | Oscaro
@@ -69,6 +76,7 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 |Lebouseuh 
 | 8 
 | PUBG Mobile
+|-
 |Kaatsup 
 | 13 
 | PUBG Mobile
@@ -76,6 +84,7 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 |Joyca 
 | 12 
 | Rhinoshoeld
+|-
 |Theobabac 
 | 17 
 | Rhinoshoeld
@@ -83,6 +92,7 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 |Etienne moustache 
 | 3 
 | World Of Tanks
+|-
 |Amixem 
 | 20 
 | World Of Tanks
