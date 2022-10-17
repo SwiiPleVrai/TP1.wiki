@@ -1,6 +1,6 @@
 ==Le GP Explorer==
 Le grand prix Explorer est un course de Fomule 4 sur le circuit Bugatti du Mans réunissant 22 personnalité du Web dont [https://fr.wikipedia.org/wiki/Squeezie "Squeezie"], l'organisateur de cet événement avec 37 mille spectateur sur place et plus d'un millions de viewer sur Twitch, record français actuel.
-Ce projet débutera officielement le 5 avril avec 6 moix d'entrainement à la FFSA pour la course du 8 octobre 2022.
+Ce projet débutera officielement le 5 avril avec 6 moix d'entrainement à la [https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_du_sport_automobile FFSA] pour la course du 8 octobre 2022.
 
 ==PILOTES==
 
