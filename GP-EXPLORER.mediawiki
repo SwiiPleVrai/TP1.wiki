@@ -296,6 +296,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 | +2tours
 |12
 |1
+|-
 |abd.
 |21
 |Xari
