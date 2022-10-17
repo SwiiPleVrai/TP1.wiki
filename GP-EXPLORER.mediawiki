@@ -122,7 +122,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Sylvain Levy
 |NordVPN Vilbrequin
 |15
-|
+| -
 |2
 |90
 |-
@@ -131,7 +131,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Depielo
 |Oscaro
 |15
-|+0s248
+| +0s248
 |1
 |78
 |-
@@ -140,7 +140,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Etienne Moustache
 |World OF Tanks
 |15
-|+5s100
+| +5s100
 |3
 |70
 |-
@@ -149,7 +149,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Lebouseuh
 |PUBG Mobile
 |15
-|+23s079
+| +23s079
 |8
 |62
 |-
@@ -158,7 +158,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Squeezie
 |MW2 Racing Team
 |15
-|+26s329
+| +26s329
 |6
 |54
 |-
@@ -167,7 +167,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Valouzz
 |Oscaro
 |15
-|+42s280
+| +42s280
 |14
 |47
 |-
@@ -176,7 +176,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Djilsi
 |Alpine
 |15
-|+1tour
+| +1tour
 |12
 |40
 |-
@@ -185,7 +185,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Manon Lanza
 |Alpine
 |15
-|+1tour 
+| +1tour 
 |10
 |35
 |-
@@ -194,7 +194,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Bibi
 |Black Adam
 |15
-|+1tour
+| +1tour
 |11
 |30
 |-
@@ -203,7 +203,7 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Dobby
 |Fruitz
 |15
-|+1tour
+| +1tour
 |9
 |28
 |-
@@ -212,6 +212,105 @@ Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit 
 |Gotaga
 |MW2 Racing Team
 |15
-|+1tour
-
+| +1tour
+|16
+|26
+|-
+|12
+|26
+|TheoBabac
+|Rhinoshield
+|15
+| +1tour
+|17
+|24
+|-
+|13
+|27
+|Kaatsup
+|PUBG Mobile
+|15
+| +1 tour
+|13
+|20
+|-
+|14
+|49
+|Amixem
+|World Of Thanks
+|15
+| +1tour
+|20
+|18
+|-
+|15
+|3
+|Seb
+|iGraal
+|15
+| +1tour
+|18
+|14
+|-
+|16
+|12
+|Domingo
+|Cupra Team Pax
+|15
+| +1tour
+|21
+|10
+|-
+|17
+|24
+|Prime
+|Black Adam
+|15
+| +2tours
+|4
+|8
+|-
+|18
+|8
+|Sofyan
+|iGraal
+|15
+| +2tours
+|19
+|6
+|-
+|19
+|13
+|Deujna
+|Fruitz
+|15
+| +2tours
+| 22
+|4
+|-
+|20
+|29
+|Joyca
+|Rhinoshield
+|15
+| +2tours
+|12
+|1
+|abd.
+|21
+|Xari
+|Cupra Team Pax
+|12
+|Abd
+|7
+|0
+|-
+|abd.
+|10
+|Pierre Chabrier
+|NordVPN Vilbrequin
+|12
+|Abd
+|5
+|0
 |}
