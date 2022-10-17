@@ -12,15 +12,15 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 ! ecurie
 |-
 |Manon Lanza 
-| 10 
+| 6 
 | Alpine
 |-
 |Djilsi 
-| 15 
+| 6 
 | Alpine
 |-
 |Prime 
-| 4 
+| 24 
 | Black Adam
 |-
 |Bibi 
@@ -28,75 +28,75 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 | Black Adam
 |-
 |Xari 
-| 7 
+| 21 
 | Cupra Team Pax
 |-
 |Domingo 
-| 21 
+| 12 
 |Cupra Team Pax
 |-
 |Dobby 
-| 9 
+| 31 
 | Fruitz
 |-
 |Deujna 
-| 22 
+| 13 
 | Fruitz
 |-
 |seb 
-| 18 
+| 3 
 | IGraal
 |-
 |Sofyan 
-|19 
+| 8 
 | IGraal
 |-
 |Squeezie 
-| 6 
+| 14 
 | Mw2 Racing Team
 |-
 |Goaga 
-| 6 
+| 7 
 | Mw2 Racing Team
 |-
 |Sylvain Levy 
-| 2 
-|NordVPN Vilbrequin
+| 16 
+| NordVPN Vilbrequin
 |-
 |Pierre Chabrier 
-| 5 
+| 10 
 |NordVPN Vilbrequin
 |-
 |Depielo 
-| 1 
+| 64 
 | Oscaro
 |-
 |Valouzz 
-| 14 
+| 30 
 | Oscaro
 |-
 |Lebouseuh 
-| 8 
+| 94 
 | PUBG Mobile
 |-
 |Kaatsup 
-| 13 
+| 27 
 | PUBG Mobile
 |-
 |Joyca 
-| 12 
+| 29 
 | Rhinoshoeld
 |-
 |Theobabac 
-| 17 
+| 26 
 | Rhinoshoeld
 |-
 |Etienne moustache 
-| 3 
+| 99 
 | World Of Tanks
 |-
 |Amixem 
-| 20 
+| 49 
 | World Of Tanks
 |}
 
@@ -105,3 +105,113 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 Circuit
 
 Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit Bugatti - Le Mans]. ce circuit a connu une evolution de son tracé au fil des années. Ce circuit est utilisé une fois en F1 en 1967 avant d’etre deplacer au circuit Paul Ricard. Il est donc un choix idéal, d’une longueur de 4.185 kilometres et composé d’un total de 11 virages dont 7 à droites et 4 à gauche.
+
+==RESULTATS==
+{|
+! style="text-align:left;"| Pos.
+! num
+!Pilote
+!Ecurie
+!Tours
+!Tps/Abd
+!Grille
+!Pts
+|-
+|1
+|16
+|Sylvain Levy
+|NordVPN Vilbrequin
+|15
+|
+|2
+|90
+|-
+|2
+|64
+|Depielo
+|Oscaro
+|15
+|+0s248
+|1
+|78
+|-
+|3
+|99
+|Etienne Moustache
+|World OF Tanks
+|15
+|+5s100
+|3
+|70
+|-
+|4
+|94
+|Lebouseuh
+|PUBG Mobile
+|15
+|+23s079
+|8
+|62
+|-
+|5
+|14
+|Squeezie
+|MW2 Racing Team
+|15
+|+26s329
+|6
+|54
+|-
+|6
+|30
+|Valouzz
+|Oscaro
+|15
+|+42s280
+|14
+|47
+|-
+|7
+|15
+|Djilsi
+|Alpine
+|15
+|+1tour
+|12
+|40
+|-
+|8
+|6
+|Manon Lanza
+|Alpine
+|15
+|+1tour 
+|10
+|35
+|-
+|9
+|11
+|Bibi
+|Black Adam
+|15
+|+1tour
+|11
+|30
+|-
+|10
+|31
+|Dobby
+|Fruitz
+|15
+|+1tour
+|9
+|28
+|-
+|11
+|7
+|Gotaga
+|MW2 Racing Team
+|15
+|+1tour
+
+|}
