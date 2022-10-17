@@ -1,481 +1,89 @@
-Le '''GP Explorer''' ou '''Grand Prix Explorer''' est une [[compétition automobile]] de [[Formule 4]] réunissant 22 personnalités d'Internet organisée par le [[Vidéaste web|vidéaste]] Lucas « [[Squeezie]] » Hauchard.
 
-La première édition se tient le {{Date-|08|10|2022}} au [[Circuit Bugatti|Circuit Bugatti du Mans]]. Diffusée en direct sur [[Twitch]], celle-ci établit le nouveau record français de visionnages concurrents avec plus d'un million de téléspectateurs réunis pour assister à l'évènement.
 
-== Historique ==
-[[Fichier:Bugatti Circuit1.jpg|gauche|vignette|Le [[circuit Bugatti]], lieu de compétition du GP Explorer en 2022.]]
+==PILOTES==
 
-La course est créée par le vidéaste [[Squeezie]]. En 2020, durant la quatrième édition du [[Z Event]], il propose comme objectif de don de mettre au point un {{Citation|tournoi IRL de [[Formule Renault]]}} si la cagnotte atteignait une certaine somme durant l’événement. Deux ans plus tard, il révèle les détails du projet lors d’un live sur [[Twitch]] le 5 avril 2022<ref name=":1">{{Lien web |langue=fr |auteur=Maxime Birken |titre=Squeezie compte bien concurrencer la F1 ce week-end |url=https://www.huffingtonpost.fr/divertissement/video/squeezie-met-youtube-et-twitch-aux-courses-automobiles-avec-son-gp-explorer_208696.html |site=Le HuffPost |date=2022-10-08 |consulté le=2022-10-08}}</ref>.
+Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont regrouper par binome dans 11 ecuries:
 
-La première édition se tient le {{Date-|08|10|2022}} au [[Circuit Bugatti|circuit Bugatti du Mans]]<ref>{{Article |langue=fr |titre=GP Explorer: 22 des plus grands streamers français dans une course de Formule 4 |url=https://www.20min.ch/fr/story/22-des-plus-grands-streamers-francais-dans-une-course-de-formule-4-243832119154 |périodique=[[20 Minutes (Suisse)|20 minutes]] |date=2022-10-08 |consulté le=2022-10-08}}</ref> réunissant 22 [[Streaming|streameurs]] et [[Vidéaste web|vidéastes web]] français, répartis en onze équipes<ref name=":1" />{{,}}<ref>{{Article |langue=fr |prénom=Benjamin |nom=Pierret |titre=Squeezie au Mans pour son Grand Prix automobile, avec 21 autres stars d'Internet |url=https://www.bfmtv.com/people/squeezie-au-mans-pour-son-grand-prix-automobile-avec-21-autres-stars-d-internet_AN-202210080213.html |périodique=[[BFM TV]] |date=2022-10-08 |consulté le=2022-10-08}}</ref>{{,}}<ref>{{Article |langue=fr |titre=GP Explorer : le youtubeur Squeezie organise une course de F4 sur le circuit Bugatti du Mans |url=https://www.cnews.fr/sport/2022-10-08/gp-explorer-le-youtubeur-squeezie-organise-une-course-de-f4-sur-le-circuit-bugatti |périodique=[[CNews]] |date=2022-10-08 |consulté le=2022-10-08}}</ref>. Ces non professionnels des sports automobiles réalisent pendant plusieurs mois des entraînements dont certains ayant l'obligation de passer le permis de conduire comme le youtubeur [[Seb la Frite|Seb]]<ref>{{Article |langue=fr |titre=Esport - Jeux vidéo : Squeezie organise un Grand Prix de Formule 4 entre youtubeurs |url=https://www.lequipe.fr/Jeuxvideo/Actualites/Esport-jeux-video-squeezie-organise-un-grand-prix-de-formule-4-entre-youtubeurs/1326618 |périodique=[[L'Équipe]] |date=2022-04-08 |consulté le=2022-10-08}}</ref>. Le chanteur [[Maxence (chanteur)|Maxence]] qui devait initialement concourir aux côtés de Seb abandonne après plusieurs entrainements et déclare « j’arrivais pas à m’y mettre à fond, à profiter assez, j’étais trop distrait ». C'est finalement le vidéaste Sofyan qui le remplace<ref>{{Lien web |langue=fr-FR |prénom=Achille |nom=Bouvin |titre=Maxence s’explique sur son abandon du GP Explorer |url=https://intrld.com/maxence-sexplique-sur-son-abandon-du-gp-explorer/ |site=Interlude |date=2022-08-29 |consulté le=2022-10-10}}</ref>.
-
-Celle-ci est remportée par Sylvain Levy du duo [[Vilebrequin (chaîne Youtube)|Vilebrequin]], suivi de [[Depielo]] et Étienne Moustache.
-
-L'évènement est organisé par Bump, l'agence d'influenceurs de Squeezie<ref name=":3">{{Lien web |langue=fr |prénom=Jalil |nom=Chaouite |titre=Pourquoi le Grand Prix Explorer de Squeezie est bien plus qu’une course de YouTubers |url=https://www.automobile-magazine.fr/toute-l-actualite/article/36117-pourquoi-le-grand-prix-explorer-de-squeezie-est-bien-plus-quune-course-de-youtubers |accès url=libre |site=L'Automobile Magazine |date=2022-10-10 |consulté le=2022-10-13}}</ref>. 
-
-== Séance de qualification ==
-
-=== Résultats des qualifications ===
-Pour répartir l'ordre de la grille de départ, trois séances de qualifications sont organisées, chacune d'une durée de {{Unité|15|minutes}}.
-
-==== Séance Q1 ====
-Pour empêcher trop de trafic sur la piste, les premières qualifications sont divisées en deux groupes de 11 voitures. Les vingt-deux pilotes participent et les seize mieux classés seront qualifiés pour la Q2.
-
-==== Séance Q2 ====
-Dans la deuxième séance de qualifications, seuls les dix pilotes les plus rapides sont classés pour la Q3. Alors qu'il reste trois minutes de qualifications, [[Joyca]] percute le mur droit au bout de la courbe Dunlop<ref>{{Article |langue=fr |auteur institutionnel=Le HuffPost |titre=Plus de peur que de mal pour ce youtubeur qui se crashe aux GP Explorer de Squeezie |url=https://www.huffingtonpost.fr/divertissement/article/au-gp-explorer-le-youtubeur-joyca-se-crashe-mais-plus-de-peur-que-de-mal_208725.html |périodique=[[Le HuffPost]] |date=2022-10-08 |consulté le=2022-10-08}}</ref>. Sa monoplace est très endommagée, les mécaniciens commencent les réparations, mais ses chances de pouvoir prendre le départ de la course sont faibles<ref name=":0" />{{,}}<ref>{{Article |langue=fr-FR |prénom=Justin |nom=Noto |titre=GP Explorer : un impressionnant crash pendant les qualifications |url=https://intrld.com/gp-explorer-un-impressionnant-crash-pendant-les-qualifications/ |périodique=Interlude |date=2022-10-08 |consulté le=2022-10-08}}</ref>.
-
-==== Séance Q3 ====
-Lors de la troisième séance, [[LeBouseuh|Romain Goisbeau]] fait une tête à queue et termine dans les graviers déclenchant un drapeau rouge alors qu'il reste moins de quatre minutes. Après l'évacuation de la monoplace sur une grue, la séance peut reprendre et [[Depielo]] signe le meilleur temps de toutes les séances confondues et prend la [[pole position]], devant Sylvain et Étienne<ref>{{Article |prénom=Guillaume |nom=Nedelec |titre=GP Explorer. Depielo signe la pole position sur le fil |url=https://www.ouest-france.fr/sport/auto/gp-explorer-depielo-signe-la-pole-position-sur-le-fil-831b3f0a-46ec-11ed-9ed4-f8184eadfd49 |périodique=[[Ouest-France]] |date=08/10/2022}}</ref>.
-
-=== Grille de départ ===
-{| class="wikitable sortable alternance"
-|+Résultats des qualifications
-! scope="col" |{{abréviation discrète|Pos.|Position}}
-! scope="col" |Pilote
-! scope="col" |Écurie
-! scope="col" |Qualifications 1
-! scope="col" |Qualifications 2
-! scope="col" |Qualifications 3
+{|
+!style="margin"margin:auto"
+! Noms 
+! Numéros 
+! ecurie
 |-
-|'''1'''
-|{{FRA-d}} [[Depielo]]
-|[[Oscaro]]
-|'''1 min 43 s 632'''
-| '''1 min 43 s 090'''
-|'''1 min 41 s 958'''
+|Manon Lanza 
+| 10 
+| Alpine
+|Djilsi 
+| 15 
+| Alpine
 |-
-|'''2'''
-|{{FRA-d}} [[Vilebrequin (chaîne Youtube)|Sylvain Levy]]
-|[[NordVPN]] [[Vilebrequin (chaîne Youtube)|Vilebrequin]]
-|1 min 47 s 947
-|1 min 43 s 879
-|1 min 42 s 380
+|Prime 
+| 4 
+| Black Adam
+|Bibi 
+| 11 
+| Black Adam
 |-
-|'''3'''
-|{{FRA-d}} Étienne Moustache
-|[[World of Tanks]]
-|1 min 45 s 562
-| 1 min 44 s 547
-|1 min 43 s 603
+|Xari 
+| 7 
+| Cupra Team Pax
+|Domingo 
+| 21 
+|Cupra Team Pax
 |-
-|'''4'''
-|{{FRA-d}} [[Prime (vidéaste)|Prime]]
-|[[Black Adam (film)|Black Adam]]
-|1 min 44 s 663
-| 1 min 45 s 632
-|1 min 44 s 187
+|Dobby 
+| 9 
+| Fruitz
+|Deujna 
+| 22 
+| Fruitz
 |-
-|'''5'''
-|{{FRA-d}} [[Vilebrequin (chaîne Youtube)|Pierre Chabrier]]
-|[[NordVPN]] [[Vilebrequin (chaîne Youtube)|Vilebrequin]]
-|1 min 47 s 988
-|1 min 48 s 043
-|1 min 45 s 669
+|seb 
+| 18 
+| IGraal
+|Sofyan 
+|19 
+| IGraal
 |-
-|'''6'''
-|{{FRA-d}} [[Squeezie]]
-|[[Call of Duty: Modern Warfare II|MWII]] Racing Team
-|1 min 47 s 613
-| 1 min 47 s 979
-|1 min 46 s 361
+|Squeezie 
+| 6 
+| Mw2 Racing Team:
+|Goaga 
+| 6 
+| Mw2 Racing Team:
 |-
-|'''7'''
-|{{FRA-d}} [[Xari]]
-|[[Cupra (marque)|Cupra]] Team Pax
-|1 min 46 s 084
-| 1 min 45 s 453
-|1 min 46 s 591
+|Sylvain Levy 
+| 2 
+|NordVPN Vilbrequin
+|Pierre Chabrier 
+| 5 
+|NordVPN Vilbrequin
 |-
-|'''8'''
-|{{FRA-d}} [[LeBouseuh]]
-|[[PUBG: Battlegrounds|PUBG Mobile]]
-|1 min 45 s 242
-| 1 min 45 s 901
-|1 min 52 s 471
+|Depielo 
+| 1 
+| Oscaro
+|Valouzz 
+| 14 
+| Oscaro
 |-
-|'''9'''
-|{{FRA-d}} Dobby
-|Fruitz
-|1 min 52 s 535
-| 1 min 52 s 276
-|1 min 54 s 077
-|-
-|'''10'''
-|{{FRA-d}} Manon Lanza
-|[[Alpine (automobile)|Alpine]]
-|1 min 52 s 386
-| 1 min 50 s 297
-|1 min 54 s 162
-|-
-|'''11'''
-|{{FRA-d}} Bibi
-|[[Black Adam (film)|Black Adam]]
-|1 min 52 s 334
-| 1 min 53 s 584
-| rowspan="12" |
-|-
-|'''12'''
-|{{FRA-d}} [[Joyca]]
-|Rhinoshield
-|1 min 53 s 207
-| 1 min 53 s 599
-|-
-|'''13'''
-|{{FRA-d}} Kaatsup
-|[[PUBG: Battlegrounds|PUBG Mobile]]
-|1 min 50 s 947
-| 1 min 56 s 737
-|-
-|'''14'''
-|{{FRA-d}} Valouzz
-|[[Oscaro]]
-|1 min 49 s 299
-| 1 min 57 s 592
-|-
-|'''15'''
-|{{FRA-d}} Djilsi
-|[[Alpine (automobile)|Alpine]]
-|1 min 52 s 568
-| 1 min 58 s 904
-|-
-|'''16'''
-|{{FRA-d}} [[Gotaga]]
-|[[Call of Duty: Modern Warfare II|MWII]] Racing Team
-|1 min 53 s 333
-| 2 min 00 s 632
-|-
-|'''17'''
-|{{FRA-d}} TheoBabac
-|Rhinoshield
-|1 min 54 s 513
-| rowspan="6" |
-|-
-|'''18'''
-|{{FRA-d}} [[Seb la Frite|Seb]]
-|[[iGraal]]
-|1 min 54 s 786
-|-
-|'''19'''
-|{{FRA-d}} Sofyan
-|[[iGraal]]
-|1 min 56 s 748
-|-
-|'''20'''
-|{{FRA-d}} [[Amixem]]
-|[[World of Tanks]]
-|1 min 57 s 325
-|-
-|'''21'''
-|{{FRA-d}} [[Domingo (streamer)|Domingo]]
-|[[Cupra (marque)|Cupra]] Team Pax
-|1 min 58 s 871
-|-
-|'''22'''
-|{{FRA-d}} Deujna
-|Fruitz
-|2 min 06 s 309
-|}
-
-== Résumé de la course ==
-{{Section travail inédit|date=octobre 2022}}
-Avant la course, les mécaniciens annoncent avoir réussi à réparer la monoplace de Joyca à temps, signifiant que tous les pilotes peuvent prendre le départ<ref>{{Lien web |url=https://www.ouest-france.fr/sport/auto/gp-explorer-exploit-des-mecaniciens-la-voiture-du-joyca-accidentee-lors-des-essais-est-reparee-51247826-470b-11ed-8aac-483dd288c11f |titre=GP Explorer : exploit des mécaniciens, la voiture de Joyca, accidentée lors des essais, est réparée |auteur=Bruno Palmet et Gwenaëlle Lavenant |éditeur=Le Maine Libre |date=8 octobre 2022 |consulté le=10 octobre 2022}}.</ref>{{,}}<ref>{{Lien web |url=https://www.rtl.be/sport/tous-les-sports/auto-moto/record-d-audience-sur-twitch-emotion-batailles-intenses-des-youtubers-font-briller-la-f4-dans-une-course-de-folie-videos--1407427.aspx |titre=Record d'audience sur Twitch, émotion, batailles intenses: des YouTubers font briller la F4 dans une course de folie (vidéos) |auteur=Alexandre Braeckman |éditeur=RTL Sport |date=8 octobre 2022 |consulté le=10 octobre 2022}}.</ref>.
-
-Après deux tours de formations pour chauffer les pneus, la course débute avec le [[départ lancé]]. Sylvain et Pierre-Olivier partent en tête, mais Sylvain prend l'avantage avant la courbe Dunlop<ref name="LiveOuestFranceCourse">{{Article |langue=fr |prénom1=Clément |nom1=Le Lay |prénom2=Guillaume |nom2=Nédelec |titre=GP Explorer au Mans. Devant plus d’un million de spectateurs, Sylvain Levy s’impose au Bugatti |url=https://www.ouest-france.fr/sport/auto/direct-gp-explorer-au-mans-suivez-la-course-de-formule-4-organisee-par-squeezie-en-live-0c494a48-4714-11ed-9ed4-f8184eadfd49 |périodique=[[Ouest-France]] |date=2022-10-08 |consulté le=2022-10-08}}.</ref>.
-
-Au sixième tour, alors que les deux voitures de tête se suivent, Sylvain [[Sous-virage|sous-vire]] légèrement dans le virage du Garage Vert, et Depielo passe à l'intérieur. Deux tours plus tard, Depielo est également victime d'un sous-virage dans le virage de Chapelle et Sylvain en profite pour se faufiler à l'intérieur.
-
-À la fin du douzième tour, [[Xari]] glisse et fait une tête à queue à 180° dans le virage du raccordement. Pierre Chabrier qui le suivait de près percute l'autre monoplace, déclenchant un [[Drapeaux en Formule 1|drapeau jaune]] sous régime de [[voiture de sécurité]]. Les deux voitures parviennent à rentrer au stand, tandis que la voiture de sécurité se retire à la fin du treizième tour. Sylvain peut donc imposer son rythme lors de la relance dans la ligne droite, suivi de près par Depielo. Dans l'entame du quatorzième tour, [[Prime (vidéaste)|Prime]] perd le contrôle et termine dans les graviers.
-
-Lors des deux derniers tours, Depielo tente des offensives sur Sylvain, mais ne parvient pas à trouver l'ouverture. Sylvain est donc sacré vainqueur, avec seulement un peu plus de deux dixièmes de secondes d'avance sur Depielo<ref name=":2">{{Article |langue=fr-FR |auteur institutionnel=Interlude |titre=GP Explorer : découvrez les résultats et le classement du GP Explorer ! |url=https://intrld.com/gp-explorer-decouvrez-les-resultats-et-le-classement-du-gp-explorer/ |périodique=Interlude |date=2022-10-08 |consulté le=2022-10-08}}</ref>{{,}}<ref>{{Lien web |langue=fr |auteur=Milkameluna |titre=GP Explorer Squeezie : Les 5 meilleurs moments de la course Twitch événement ! |url=https://www.millenium.org/news/395763.html |accès url=libre |site=Millenium FR |date=09/10/2022 |consulté le=2022-10-13}}</ref>.
-
-=== Classement de la course ===
-{| class="wikitable sortable alternance"
-|+Classement de la course
-! scope="col" |{{abréviation discrète|Pos.|Position}}
-! scope="col" |{{numéro}}
-! scope="col" |Pilote
-! scope="col" |Écurie
-! scope="col" |Tours
-! scope="col" |Temps/Abandon
-! scope="col" |Grille
-! scope="col" |Points
-|-
-|'''1'''
-|16
-|{{FRA-d}} '''[[Vilebrequin (chaîne Youtube)|Sylvain Levy]]'''
-|[[NordVPN]] [[Vilebrequin (chaîne Youtube)|Vilebrequin]]
-| rowspan="20" |15
+|Lebouseuh 
+| 8 
+| PUBG Mobile
+|Kaatsup 
+| 13 
+| PUBG Mobile
 |
-|2
-|'''90'''
+|Joyca 
+| 12 
+| Rhinoshoeld
+|Theobabac 
+| 17 
+| Rhinoshoeld
 |-
-|'''2'''
-|64
-|{{FRA-d}} '''[[Depielo]]'''
-|[[Oscaro]]
-| + 0 s 248
-|1
-|'''78'''
-|-
-|'''3'''
-|99
-|{{FRA-d}} '''Étienne Moustache'''
-|[[World of Tanks]]
-| + 5 s 100
-|3
-|'''70'''
-|-
-|'''4'''
-|94
-|{{FRA-d}} '''[[LeBouseuh]]'''
-|[[PUBG: Battlegrounds|PUBG Mobile]]
-| + 23 s 079
-|8
-|'''62'''
-|-
-|'''5'''
-|14
-|{{FRA-d}} '''[[Squeezie]]''' 
-|[[Call of Duty: Modern Warfare II|MWII]] Racing Team
-| + 26 s 329
-|6
-|'''54'''
-|-
-|'''6'''
-|30
-|{{FRA-d}} '''Valouzz'''
-|[[Oscaro]]
-| + 42 s 280
-|14
-|'''47'''
-|-
-|'''7'''
-|15
-|{{FRA-d}} '''Djilsi'''
-|[[Alpine (automobile)|Alpine]]
-| rowspan="10" | + 1 tour
-|15
-|'''40'''
-|-
-|'''8'''
-|6
-|{{FRA-d}} '''Manon Lanza'''
-|[[Alpine (automobile)|Alpine]]
-|10
-|'''35'''
-|-
-|'''9'''
-|11
-|{{FRA-d}} '''Bibi'''
-|[[Black Adam (film)|Black Adam]]
-|11
-|'''30'''
-|-
-|'''10'''
-|31
-|{{FRA-d}} '''Dobby'''
-|Fruitz
-|9
-|'''28'''
-|-
-|'''11'''
-|07
-|{{FRA-d}} '''[[Gotaga]]'''
-|[[Call of Duty: Modern Warfare II|MWII]] Racing Team
-|16
-|'''26'''
-|-
-|'''12'''
-|26
-|{{FRA-d}} '''TheoBabac'''
-|Rhinoshield
-|17
-|'''24'''
-|-
-|'''13'''
-|27
-|{{FRA-d}} '''Kaatsup'''
-|[[PUBG: Battlegrounds|PUBG Mobile]]
-|13
-|'''20'''
-|-
-|'''14'''
-|49
-|{{FRA-d}} '''[[Amixem]]'''
-|[[World of Tanks]]
-|20
-|'''18'''
-|-
-|'''15'''
-|3
-|{{FRA-d}} '''[[Seb la Frite|Seb]]'''
-|[[iGraal]]
-|18
-|'''14'''
-|-
-|'''16'''
-|12
-|{{FRA-d}} '''[[Domingo (streamer)|Domingo]]'''
-|[[Cupra (marque)|Cupra]] Team Pax
-|21
-|'''10'''
-|-
-|'''17'''
-|24
-|{{FRA-d}} '''[[Prime (vidéaste)|Prime]]'''
-|[[Black Adam (film)|Black Adam]]
-| rowspan="4" | + 2 tours
-|4
-|'''8'''
-|-
-|'''18'''
-|8
-|{{FRA-d}} '''Sofyan'''
-|[[iGraal]]
-|19
-|'''6'''
-|-
-|'''19'''
-|13
-|{{FRA-d}} '''Deujna'''
-|Fruitz
-|22
-|'''4'''
-|-
-|'''20'''
-|29
-|{{FRA-d}} '''[[Joyca]]'''
-|Rhinoshield
-|12
-|'''1'''
-|-
-|'''{{abréviation discrète|Abd.|Abandon}}'''
-|21
-|{{FRA-d}} '''[[Xari]]'''
-|[[Cupra (marque)|Cupra]] Team Pax
-| rowspan="2" |12
-| rowspan="2" |Abandon
-|7
-|'''0'''
-|-
-|'''{{abréviation discrète|Abd.|Abandon}}'''
-|10
-|{{FRA-d}} '''[[Vilebrequin (chaîne Youtube)|Pierre Chabrier]]'''
-|[[NordVPN]] [[Vilebrequin (chaîne Youtube)|Vilebrequin]]
-|5
-|'''0'''
+|Etienne moustache 
+| 3 
+| World Of Tanks
+|Amixem 
+| 20 
+| World Of Tanks
 |}
-
-=== Pole position et record du tour ===
-
-* [[Pole position]] : {{FRA-d}} [[Depielo|Pierre-Olivier Valette]] ([[Oscaro]]) en '''1 min 41 s 958''' ({{unité|147,767|km/h}}).
-* [[Meilleur tour en course]] : {{FRA-d}} [[Depielo|Pierre-Olivier Valette]] ([[Oscaro]]) en '''1 min 41 s 877''' ({{unité|147,884|km/h}}) au deuxième tour de la course.
-
-=== Classement par écurie ===
-Avec [[Depielo|Pierre-Olivier Valette]] ({{2e}}) et Valouzz ({{6e}}), [[Oscaro]] est sacré vainqueur du classement des écuries<ref name=":2" />.
-{| class="wikitable sortable alternance"
-|+Classement par écurie
-! scope="col" |{{abréviation discrète|Pos.|Position}}
-! scope="col" |Écurie
-! scope="col" |Points
-|-
-|'''1'''
-|[[Oscaro]]
-|'''125'''
-|-
-|'''2'''
-|[[NordVPN]] 
-|'''90'''
-|-
-|'''3'''
-|[[World of Tanks]]
-|'''88'''
-|-
-|'''4'''
-|[[PUBG: Battlegrounds|PUBG Mobile]]
-|'''82'''
-|-
-|'''5'''
-|[[Call of Duty: Modern Warfare II|MWII]] Racing Team
-|'''80'''
-|-
-|'''6'''
-|[[Alpine (automobile)|Alpine]]
-|'''75'''
-|-
-|'''7'''
-|[[Black Adam (film)|Black Adam]]
-|'''38'''
-|-
-|'''8'''
-|Fruitz
-|'''34'''
-|-
-|'''9'''
-|Rhinoshield
-|'''25'''
-|-
-|'''10'''
-|[[iGraal]]
-|'''20'''
-|-
-|'''11'''
-|[[Cupra (marque)|Cupra]] Team Pax
-|'''10'''
-|}
-
-== Faits marquants ==
-=== Accident ===
-Lors de la phase de qualifications, [[Joyca]] est victime d'un important accident à la sortie de la courbe Dunlop qui endommage sévèrement sa voiture<ref name=":0">{{Article |langue=fr |prénom=Gwenaëlle |nom=Lavenant |titre=GP Explorer au Mans : après le crash de Joyca, les internautes émus |url=https://www.ouest-france.fr/pays-de-la-loire/le-mans-72000/gp-explorer-au-mans-fin-de-l-aventure-pour-joyca-apres-le-crash-les-internautes-emus-d99517ce-46ed-11ed-8aac-483dd288c11f |accès url=libre |date=8 octobre 2022 |consulté le=8 octobre 2022 |périodique=[[Ouest-France]]}}</ref>. Les mécaniciens parviennent à réparer la monoplace et le vidéaste est en mesure de prendre le départ. Il réagit : {{Citation|Je suis arrivé là, dans la grande Dunlop de la mort, y a un mur qui fait un peu flipper, ben je l’ai pris.}}<ref name=":0" />
-
-=== Personnalités invitées ===
-En 2022, le trophée de la troisième position est remis par [[Matthieu Vaxiviere]], de la deuxième position par [[Bigflo et Oli|Bigflo & Oli]] puis celui du vainqueur par [[Jamel Debbouze]]<ref>{{Article |prénom=Bruno |nom=Palmet |titre=VIDÉO. Jamel Debbouze pour la première fois sur le circuit des 24 Heures du Mans au GP Explorer |url=https://www.ouest-france.fr/pays-de-la-loire/le-mans-72000/video-jamel-debbouze-pour-la-premiere-fois-sur-le-circuit-des-24-heures-du-mans-au-gp-explorer-0a4a87d9-4b86-4e0a-8b4d-7ef228f63211 |périodique=[[Ouest-France]] |date=8 octobre 2022 |consulté le=9 octobre 2022}}</ref>.
-
-En 2022, le concert est assuré par [[Bianca Costa]], [[Bigflo et Oli]] ainsi que [[Myd]]<ref>{{Lien web |langue=fr |titre=GP Explorer : Squeezie réunit 40 000 personnes pour une course de youtubeurs sur le circuit du Mans |url=https://www.ladepeche.fr/2022/10/08/gp-explorer-squeezie-reunit-40-000-personnes-pour-une-course-de-youtubeurs-sur-le-circuit-du-mans-10723481.php |accès url=libre |site=ladepeche.fr |date=08/10/2022 |consulté le=2022-10-13}}</ref>.
-
-== Autour de la course ==
-=== Nombres de spectateurs par année ===
-{| class="wikitable"
-|+
-! scope="col" |Année
-! scope="col" |Sur place
-! scope="col" |Sur Twitch
-|-
-|2022
-|37 000<ref name=":1" />
-|
-* nombre maximum de spectateurs en simultané : 1 044 867<ref name="LiveOuestFranceCourse"/>
-* vues cumulées<ref group="alpha">Vues cumulées sur le temps de diffusion (soite 10 heures et 21 minutes de [[Streaming|stream]])</ref> : 12,5 millions
-|}
-
-En 2022, l'événement est [[Diffusion en direct|diffusé en direct]] sur [[Twitch]] et [[Réalisateur de télévision|réalisé]] par Olivier Denis – réalisateur des [[24 Heures du Mans]] – avec les moyens d'AMP Visual TV<ref>{{Lien web |auteur=Ludovic Galtier |titre=Le GP Explorer de Squeezie pulvérise un record d'audience sur Twitch |url=https://www.ozap.com/actu/le-gp-explorer-de-squeezie-pulverise-un-record-d-audience-sur-twitch/622289 |site=[[Puremédias|ozap.com]] |date=09-10-2022 |consulté le=2022-10-09}}.</ref>. Il réunit un peu plus d'un million de spectateurs en simultané, ce qui en fait un record national et le classe parmi les cinq lives Twitch avec la plus grande audience mondiale<ref>{{Article |auteur=E.R. |langue=fr |titre=Squeezie bat le record de vues sur une chaîne Twitch francophone avec son GP Explorer |url=https://www.bfmtv.com/people/squeezie-bat-le-record-de-vues-sur-une-chaine-twitch-francophone-avec-son-gp-explorer_AN-202210080255.html |périodique=[[BFM TV]] |date=2022-10-08 |consulté le=2022-10-08}}</ref>{{,}}<ref>{{Article |auteur=M.G. |langue=fr |titre=Avec 1 million de spectateurs connectés, le GP Explorer de Squeezie bat le record de vues pour une chaîne Twitch francophone |url=https://www.tf1info.fr/culture/avec-un-million-de-spectateurs-connectes-le-gp-explorer-de-squeezie-bat-le-record-de-vues-pour-une-chaine-twitch-francophone-2234787.html |périodique=[[TF1]] INFO |date=2022-10-08 |consulté le=2022-10-09}}</ref>{{,}}<ref>{{Lien web |langue=fr |auteur=Samuel Camus |titre=Plus d’un million de spectateurs sur Twitch pour le GP Explorer, une course de F4 organisée par Squeezie |url=https://www.rtbf.be/article/plus-dun-million-de-spectateurs-sur-twitch-pour-le-gp-explorer-une-course-de-f4-organisee-par-squeezie-11081929 |accès url=libre |site=RTBF |date=8/10/2022 |consulté le=2022-10-13}}</ref>.
-
-=== Perception de l'évènement par le milieu automobile ===
-Avec son record d'audience pour un évènement sur la scène de Twitch en France, l'évènement touche un public totalement différent de son public habituel. Selon [[L'Automobile Magazine]] {{Citation|le GP Explorer est non seulement une réussite côté organisation, mais c’est aussi un formidable vecteur de communication pour le sport automobile}}<ref name=":3" />.
-
-== Symboles ==
-=== Logotype ===
-<gallery>
-Fichier:GP EXPLORER - LOGO.svg|Logo du GP Explorer (depuis 2022)
-</gallery>
-
-== Galerie ==
-{{…}}
-
-== Notes et références ==
-=== Notes ===
-{{Références|groupe=alpha}}
-
-=== Références ===
-{{Références|taille=25}}
-
-== Annexes ==
-
-=== Liens externes ===
-{{Liens}}
-
-{{Portail|Le Mans|sport automobile|internet}}
-
-[[Catégorie:Course automobile]]
-[[Catégorie:Épreuve d'endurance automobile]]
-[[Catégorie:Compétition automobile en France]]
