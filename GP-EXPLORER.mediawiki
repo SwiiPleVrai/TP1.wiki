@@ -1,5 +1,5 @@
 ==Le GP Explorer==
-Le grand prix Explorer est un course de Fomule 4 sur le circuit Bugatti du Mans réunissant 22 personnalité du Web dont "Squeezie", l'organisateur de cet événement avec 37 mille spectateur sur place et plus d'un millions de viewer sur Twitch.
+Le grand prix Explorer est un course de Fomule 4 sur le circuit Bugatti du Mans réunissant 22 personnalité du Web dont "Squeezie", l'organisateur de cet événement avec 37 mille spectateur sur place et plus d'un millions de viewer sur Twitch, record français actuel.
 Ce projet débutera officielement le 5 avril avec 6 moix d'entrainement à la FFSA pour la course du 8 octobre 2022.
 
 ==PILOTES==
@@ -105,6 +105,18 @@ Le GP Explorer accueil 22 pilotes amateurs tous influenceurs. Les pilotes sont r
 Circuit
 
 Le circuit choisi est le [https://fr.wikipedia.org/wiki/Circuit_Bugatti circuit Bugatti - Le Mans]. ce circuit a connu une evolution de son tracé au fil des années. Ce circuit est utilisé une fois en F1 en 1967 avant d’etre deplacer au circuit Paul Ricard. Il est donc un choix idéal, d’une longueur de 4.185 kilometres et composé d’un total de 11 virages dont 7 à droites et 4 à gauche.
+
+==RESUME DE LA COURSE==
+
+Avant la course, les mécaniciens ont annoncé qu'ils avaient réparé la selle monoplace de Joyka à temps, ce qui signifie que tous les pilotes pouvaient partir.
+
+Après deux tours pour réchauffer les pneus, la course a commencé à rouler. Sylvain et Pierre-Olivier partent en tête, mais Sylvain passe devant Dunlop.
+
+Au sixième tour, les deux voitures de tête se succèdent, Sylvain sous-vire légèrement au virage du Garage Vert et Depielo fait le tour intérieur. Deux tours plus tard, Depielo est également victime du sous-virage de Chapelle dans le virage, et Sylvain s'engouffre.
+
+A la fin du douzième tour, Xari glisse et vire à 180° dans le virage de liaison. Pierre Chabrier, qui suivait de près, a percuté une autre monoplace, déclenchant un drapeau jaune sous le régime des voitures de sécurité. Du coup, Sylvan a pu imposer son rythme au redémarrage direct, suivi de DePillo. Au début du quatorzième tour, Prime a perdu le contrôle et s'est retrouvé sur une route de gravier.
+
+Dans les deux derniers tours, De Piero a tenté d'attaquer Sylvain mais n'a pas trouvé d'occasion. Du coup, Sylvain remporte le championnat, un peu plus de deux dixièmes de seconde devant Depielo.
 
 ==RESULTATS==
 {|
